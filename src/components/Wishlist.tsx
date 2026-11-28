@@ -124,28 +124,28 @@ export default function Wishlist() {
             42-es méret. Vízálló. Bőr. Barna (mint a többi cipőm) vagy fekete.
             Kevés díszítéssel. Inspiráció:{" "}
             <a
-              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-332020?mc=8641979"
+              href="https://www.decathlon.hu/p/ferfi-teli-turabakancs-bor-nh500/_/R-p-332020?mc=8641979&c=barna"
               target="_blank"
             >
               link1
             </a>
             ,{" "}
             <a
-              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-350703?mc=8928705"
+              href="https://www.decathlon.hu/p/ferfi-teli-turabakancs-bor-nh500/_/R-p-350703?mc=8928705&c=fekete_barna"
               target="_blank"
             >
               link2
             </a>
             ,{" "}
             <a
-              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-358882?mc=8918054"
+              href="https://www.decathlon.hu/p/vadasz-bakancs-vizhatlan-crosshunt-140/_/R-p-358882?mc=8918054&c=barna"
               target="_blank"
             >
               link3
             </a>
             ,{" "}
             <a
-              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-335920?mc=8665669"
+              href="https://www.decathlon.hu/p/ferfi-teli-turabakancs-vizhatlan-mh500/_/R-p-335920?mc=8665669&c=fekete_v%C3%B6r%C3%B6s"
               target="_blank"
             >
               link4
