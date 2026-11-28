@@ -6,6 +6,32 @@ export default function Wishlist() {
       <Item variant="outline" role="listitem" className="items-start">
         <ItemMedia variant="image" className="size-36">
           <img
+            src="https://image.alza.cz/products/DS993v8a1/DS993v8a1.jpg?width=230&height=230"
+            alt="hyperx cloud stinger 3 wireless"
+            width={144}
+            height={144}
+            loading="lazy"
+            className="aspect-square object-cover"
+          />
+        </ItemMedia>
+        <ItemContent className="gap-3">
+          <h3 className="text-lg leading-snug font-bold">
+            HyperX Cloud Stinger 3 Wireless
+          </h3>
+          <ItemDescription>
+            <a
+              href="https://www.alza.hu/hyperx-cloud-stinger-3-wireless-gaming-headset-black-d13368941.htm"
+              target="_blank"
+            >
+              Link.
+            </a>
+          </ItemDescription>
+        </ItemContent>
+      </Item>
+
+      <Item variant="outline" role="listitem" className="items-start">
+        <ItemMedia variant="image" className="size-36">
+          <img
             src="https://image.alza.cz/products/MG125e2e1/MG125e2e1.jpg?width=800&height=800"
             alt="logitech mx master 3s"
             width={144}
@@ -25,6 +51,106 @@ export default function Wishlist() {
             >
               Link.
             </a>
+          </ItemDescription>
+        </ItemContent>
+      </Item>
+
+      <Item variant="outline" role="listitem" className="items-start">
+        <ItemMedia variant="image" className="size-36">
+          <img
+            src="https://image.alza.cz/products/MD050c174c4/MD050c174c4.jpg?width=230&height=230"
+            alt="amazon kindle"
+            width={144}
+            height={144}
+            loading="lazy"
+            className="aspect-square object-cover"
+          />
+        </ItemMedia>
+        <ItemContent className="gap-3">
+          <h3 className="text-lg leading-snug font-bold">
+            Kindle (hirdetések nélkül)
+          </h3>
+          <ItemDescription>
+            <a
+              href="https://www.alza.hu/amazon-kindle-2024-16gb-bez-reklam-black-levne-d12749498.htm"
+              target="_blank"
+            >
+              Link.
+            </a>
+          </ItemDescription>
+        </ItemContent>
+      </Item>
+
+      <Item variant="outline" role="listitem" className="items-start">
+        <ItemMedia className="grid size-36 grid-cols-2 gap-1 overflow-hidden rounded-sm">
+          <img
+            src="https://contents.mediadecathlon.com/p2579575/k$436899b00a22c2d1ae86175ec95796cb/picture.jpg?format=auto&f=640x0"
+            alt="decathlon téli cipő 1"
+            width={72}
+            height={72}
+            loading="lazy"
+            className="aspect-square h-full w-full object-cover"
+          />
+          <img
+            src="https://contents.mediadecathlon.com/p2904965/k$5bf14f0e57e38666c7865830a2cda3cd/picture.jpg?format=auto&f=640x0"
+            alt="decathlon téli cipő 2"
+            width={72}
+            height={72}
+            loading="lazy"
+            className="aspect-square h-full w-full object-cover"
+          />
+          <img
+            src="https://contents.mediadecathlon.com/p2675638/k$a7c3b99343b1e5b3657535e40363dbe6/picture.jpg?format=auto&f=640x0"
+            alt="decathlon téli cipő 3"
+            width={72}
+            height={72}
+            loading="lazy"
+            className="aspect-square h-full w-full object-cover"
+          />
+          <img
+            src="https://contents.mediadecathlon.com/p2520577/k$dd3ce5ea3381935f375efe1ca68644cb/picture.jpg?format=auto&f=640x0"
+            alt="decathlon téli cipő 4"
+            width={72}
+            height={72}
+            loading="lazy"
+            className="aspect-square h-full w-full object-cover"
+          />
+        </ItemMedia>
+        <ItemContent className="gap-3">
+          <h3 className="text-lg leading-snug font-bold">
+            Decathlon téli cipő
+          </h3>
+          <ItemDescription>
+            42-es méret. Vízálló. Bőr. Barna (mint a többi cipőm) vagy fekete.
+            Kevés díszítéssel. Inspiráció:{" "}
+            <a
+              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-332020?mc=8641979"
+              target="_blank"
+            >
+              link1
+            </a>
+            ,{" "}
+            <a
+              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-350703?mc=8928705"
+              target="_blank"
+            >
+              link2
+            </a>
+            ,{" "}
+            <a
+              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-358882?mc=8918054"
+              target="_blank"
+            >
+              link3
+            </a>
+            ,{" "}
+            <a
+              href="https://www.decathlon.hu/p/redirect-from-checkout/_/R-p-335920?mc=8665669"
+              target="_blank"
+            >
+              link4
+            </a>
+            .
           </ItemDescription>
         </ItemContent>
       </Item>
@@ -75,6 +201,25 @@ export default function Wishlist() {
             >
               Link.
             </a>
+          </ItemDescription>
+        </ItemContent>
+      </Item>
+
+      <Item variant="outline" role="listitem" className="items-start">
+        <ItemMedia variant="image" className="size-36">
+          <img
+            src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2F736x%2Fb2%2Ff7%2F5d%2Fb2f75d0e48e9972a97f7f243b7931c1c.jpg&f=1&nofb=1&ipt=4bb06d7d71b2a80c410ab7396f907e74347d80e27a9e2f7218d69ac4051c40be&ipo=images"
+            alt="vékony sál"
+            width={144}
+            height={144}
+            loading="lazy"
+            className="aspect-square object-cover"
+          />
+        </ItemMedia>
+        <ItemContent className="gap-3">
+          <h3 className="text-lg leading-snug font-bold">Vékony sál</h3>
+          <ItemDescription>
+            Vékony, jó anyagú, puha sál. Fekete vagy sötétkék.
           </ItemDescription>
         </ItemContent>
       </Item>
